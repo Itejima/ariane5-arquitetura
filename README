@@ -1,0 +1,91 @@
+# Simulação Arquitetural Resiliente — Caso Ariane 5
+
+## Descrição
+
+Este projeto apresenta uma simulação de arquitetura de software resiliente inspirada no desastre do foguete Ariane 5, ocorrido em 1996. O acidente é considerado um dos principais marcos da engenharia de software, pois evidenciou como falhas de tratamento de exceções podem levar à perda total de sistemas críticos.
+
+A proposta do projeto é demonstrar, de forma prática, como uma arquitetura bem estruturada pode tratar falhas como overflow sem comprometer a continuidade da execução do sistema.
+
+---
+
+## Objetivo
+
+O objetivo é implementar uma solução baseada em boas práticas de arquitetura de software, com foco em:
+
+* Separação de responsabilidades
+* Tratamento de exceções
+* Continuidade do sistema diante de falhas
+* Simulação de uma arquitetura inspirada em microserviços
+
+---
+
+## Arquitetura do Sistema
+
+O sistema foi organizado em três camadas principais:
+
+**Repository:** responsável pelo acesso aos dados simulados (sensores).
+
+**Service:** responsável pelas regras de negócio, incluindo validação de dados, detecção de overflow e tratamento de falhas.
+
+**Controller:** responsável por orquestrar o fluxo da aplicação e apresentar os resultados.
+
+---
+
+## Conceitos Aplicados
+
+* Arquitetura em camadas
+* Tratamento de exceções (try/catch)
+* Resiliência de sistemas
+* Separação de responsabilidades (SRP)
+* Fail-safe (continuidade operacional mesmo com erro)
+
+---
+
+## Problema Simulado
+
+A simulação inclui um sensor com valor elevado o suficiente para causar overflow.
+
+Diferentemente do ocorrido no Ariane 5, o sistema desenvolvido:
+
+* Detecta o erro
+* Registra a falha
+* Continua o processamento com os dados válidos
+
+---
+
+## Tecnologias Utilizadas
+
+* JavaScript (Node.js)
+* Execução em ambiente de terminal (ex.: Visual Studio Code)
+
+---
+
+## Como Executar
+
+1. Instalar o Node.js: https://nodejs.org
+2. Baixar ou clonar o repositório
+3. Acessar a pasta do projeto pelo terminal
+4. Executar o comando:
+
+node sistema.js
+
+---
+
+## Saída Esperada
+
+=== RESULTADOS PROCESSADOS ===
+Sensor 1 → 240
+Sensor 2 → 680
+
+=== ERROS TRATADOS ===
+Sensor 3: Overflow detectado
+
+---
+
+## Conclusão
+
+A simulação demonstra que a adoção de uma arquitetura adequada, aliada ao tratamento correto de exceções, é essencial para garantir a confiabilidade de sistemas críticos.
+
+O projeto evidencia que falhas como overflow não precisam resultar em falhas catastróficas, desde que o sistema seja projetado com foco em resiliência e continuidade operacional.
+
+---
